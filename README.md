@@ -53,11 +53,11 @@ Panda-Gym-RL-Mini-Project-Spring-2025
 
  - README.md
  
- - RL-Mini-Project.pdf
+ - RL-Mini-Project.pdf (Project Document)
  
- - ML-Mini-Project.ipynb
+ - RL-Mini-Project.ipynb
 
- - ML-Mini-Project-Report.pdf
+ - RL-Mini-Project-Report.pdf
 ```
 
 ## Setup
