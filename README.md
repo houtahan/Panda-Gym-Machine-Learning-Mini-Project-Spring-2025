@@ -82,7 +82,7 @@ jupyter notebook
 Open:
 
 ```text
-notebooks/ML-Mini-Project.ipynb
+ML-Mini-Project.ipynb
 ```
 
 Run the cells in order. The notebook first explores PandaReach-v3 with random actions, then trains the DDPG agents and generates the reward plots.
